@@ -2,6 +2,8 @@
 
 A simple, offline-first weekly and monthly planner that saves your notes locally in the browser.
 
+**App URL:** https://localjournal.pages.dev/
+
 ## Features
 
 - **Weekly planner** — individual note areas for Monday through Friday, plus a combined Saturday & Sunday panel
