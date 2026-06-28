@@ -1,0 +1,19 @@
+{
+  "name": "LocalJournal",
+  "short_name": "Journal",
+  "description": "Plan your week and month. Notes saved locally for offline access.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f4f1",
+  "theme_color": "#f5f4f1",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
